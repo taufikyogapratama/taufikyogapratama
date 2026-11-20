@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hello 👋
+My name is Taufik Yoga Pratama, I am 20 years old, and I am a 7th-semester Informatics student. I enjoy learning about website programming, and my goal is to become a full-stack developer.
 
 <!--
 **taufikyogapratama/taufikyogapratama** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
